@@ -31,12 +31,6 @@ The dashboard provides insights into total sales, average sales, product categor
 - Data Visualization
 - Data Analytics
 
-#Project Files
-- Power BI dashboard (.pbix)
-- Dashboard screenshot (.png)
-- Dataset (.csv), if permitted
-- Project documentation (.pdf)
-
 #Key Insights
 The dashboard highlights sales distribution across outlet types, product categories, and outlet locations.
 It helps understand business performance and supports data-driven decision-making.
